@@ -45,12 +45,12 @@ export const client = {
     { before: "/images/drive-before.jpg", after: "/images/drive-after.jpg", label: "Driveway" },
   ] as { before: string; after: string; label: string }[],
   reviews: [
-    { name: "Sarah M.", rating: 5, text: "Absolutely fantastic work. Professional from start to finish. Couldn't recommend more highly.", date: "2 weeks ago", badge: "Local Guide" },
-    { name: "James T.", rating: 5, text: "Brilliant job. They understood exactly what we wanted and delivered beyond expectations.", date: "1 month ago" },
-    { name: "Karen D.", rating: 5, text: "Best in the area. Transformed our garden into something we're genuinely proud of.", date: "3 weeks ago", badge: "Local Guide" },
-    { name: "David R.", rating: 5, text: "From consultation to completion, everything was handled professionally. Fair pricing throughout.", date: "2 months ago" },
-    { name: "Emma W.", rating: 5, text: "Beautiful results. They delivered exactly what we asked for with a stunning finish.", date: "1 month ago" },
-    { name: "Paul H.", rating: 5, text: "Outstanding quality. Neighbours keep stopping to compliment the work. Highly recommended.", date: "3 weeks ago", badge: "Local Guide" },
+    { name: "Darren Peel", rating: 5, text: "Been out this morning really professional    good lads", date: "a year ago" },
+    { name: "Norman Crabtree", rating: 5, text: "Very good company  Very professional and do the best work   Very nice staff", date: "4 years ago", badge: "Local Guide" },
+    { name: "Roger “Glo” G", rating: 5, text: "Fantastic friendly staff and very good workman ship", date: "Edited 6 years ago", badge: "Local Guide" },
+    { name: "Michael Lodge", rating: 5, text: "Always provide a professional and high quality service using all of the correct equipment. If you require any ground maintenance services at the best prices then look no further. I couldn't recommend them highly enough 🌳 …", date: "Edited 7 years ago", badge: "Local Guide" },
+    { name: "Norman Crabtree", rating: 5, text: "This is a brilliant job  and they do there very best to keep all are costumers happy", date: "8 years ago", badge: "Local Guide" },
+    { name: "Shaun Graham", rating: 1, text: "I recently used this company to carry out a job however the job was not complete properly and is now in a worse condition. The company have refused to take ownership of this stating the man them sent does work for them however has his own company and on this occasion worked for himself! I find this a very poor excuse as it was Industrial landscape who I called, it was them that arranged the appointment and it was them who sent the worker. The worker had the full uniform on and gave me a quote on the job. I was not around when he carried out the work (or when he stood around) and it was a colleague that paid the money to him or I would not of paid a penny. I have contacted the company 4 times regarding the matter however them refuse to take responsibility. The women I spoke to today was rude and aggressive and constantly referred to the worker she had sent as someone with his own business but would not give me his contact number. I am more disappointed that I work I requested was for my place of work which is a charity and therefore it is the charity that suffers and loses out. I will upload photos in due course. Please do not make the same mistake I did and use this company. If them can do this to a charity I dread to think what them will do to a regular paying customer.", date: "8 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
   seo: {
     title: "Industrial Landscapes Ltd | Professional Landscaper in Gateshead",
